@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The AIGovOps Manifesto - Our principles and values for governance at the speed of deployment">
+    <title>The AIGovOps Manifesto | AIGovOps Foundation</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .manifesto-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: var(--spacing-xl) var(--spacing-md);
+        }
+        .manifesto-content h2 {
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-md);
+        }
+        .manifesto-content h3 {
+            margin-top: var(--spacing-md);
+            color: var(--primary-color);
+        }
+        .manifesto-content ul {
+            margin-left: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+        }
+        .manifesto-content li {
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-secondary);
+        }
+        .manifesto-content strong {
+            color: var(--text-primary);
+        }
+        .manifesto-header {
+            background: linear-gradient(135deg, var(--dark-bg), var(--dark-bg-secondary));
+            color: var(--text-light);
+            padding: var(--spacing-lg) 0;
+            text-align: center;
+        }
+        .manifesto-header h1 {
+            color: var(--text-light);
+        }
+        .version-badge {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            margin-bottom: var(--spacing-md);
+        }
+        .download-actions {
+            text-align: center;
+            margin: var(--spacing-lg) 0;
+            padding: var(--spacing-md);
+            background: var(--light-bg);
+            border-radius: 0.5rem;
+        }
+        .principle-card {
+            background: var(--light-bg);
+            padding: var(--spacing-md);
+            border-radius: 0.5rem;
+            margin-bottom: var(--spacing-md);
+            border-left: 4px solid var(--primary-color);
+        }
+        .values-list {
+            background: var(--light-bg);
+            padding: var(--spacing-md);
+            border-radius: 0.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="/">AIGovOps</a>
+                </div>
+                <div class="nav-links">
+                    <a href="/manifesto.html">Manifesto</a>
+                    <a href="https://aigovopsfoundation.org">Community</a>
+                    <a href="/resources.html">Resources</a>
+                    <a href="/about.html">About</a>
+                    <a href="/contact.html">Contact</a>
+                    <a href="https://aigovopsfoundation.org" class="btn-primary">Join Community</a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Manifesto Header -->
+    <div class="manifesto-header">
+        <div class="container">
+            <span class="version-badge">Version 2.1</span>
+            <h1>The AIGovOps Manifesto</h1>
+            <p>Founded by the AIGovOps Community</p>
+        </div>
+    </div>
+
+    <!-- Manifesto Content -->
+    <div class="manifesto-content">
+        
+        <div class="download-actions">
+            <h3>Share This Manifesto</h3>
+            <p>Download, fork, or share with your team</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+                <a href="#" class="btn-primary">Download PDF</a>
+                <a href="https://github.com/aigovops/manifesto" class="btn-secondary">Fork on GitHub</a>
+                <a href="#" class="btn-tertiary">Share</a>
+            </div>
+        </div>
+
+        <h2 id="north-star">Our North Star</h2>
+        <p class="lead">We envision a world where AI governance is not an obstacle to innovation—but the very mechanism that makes responsible innovation possible.</p>
+        
+        <p>AI is scaling faster than governance. Regulators are scrambling. Organizations are guessing. Risk is compounding. Yet the solution isn't slower AI—it's <strong>smarter pipelines</strong>.</p>
+        
+        <p>We believe in shipping trust without sacrificing velocity.</p>
+
+        <h2>✨ The Four Forces</h2>
+        <p>AIGovOps stands at the convergence of four essential forces. Together, they form the foundation for governance at the speed of deployment.</p>
+
+        <h3>1. DevOps Velocity: The Three Ways</h3>
+        <ul>
+            <li><strong>Flow</strong>: Governance should move at the speed of deployment. If it can't run in CI/CD, it won't run at scale.</li>
+            <li><strong>Feedback</strong>: Governance must be observable, auditable, and adjustable—in real-time, not quarterly reviews.</li>
+            <li><strong>Learning</strong>: Incident response and model failures are opportunities, not liabilities. We learn publicly, improve continuously.</li>
+        </ul>
+
+        <h3>2. Ethical AI Grounding</h3>
+        <ul>
+            <li>Every AI system impacts human dignity, privacy, and safety—whether we acknowledge it or not.</li>
+            <li>We design systems that respect human agency and prevent algorithmic harm, not abstract compliance checkboxes.</li>
+            <li>Responsible AI is not a layer bolted on at the end—it's a foundation built from the first commit.</li>
+        </ul>
+
+        <h3>3. ML Debt Awareness</h3>
+        <ul>
+            <li>Every unchecked data pipeline, unmonitored model deployment, or black-box output incurs <strong>governance debt</strong>.</li>
+            <li>Like technical debt, governance debt compounds. If we don't track it, reduce it, and prevent it—it multiplies.</li>
+            <li>Governance debt is real. It's measurable. And it's reversible—if we act early.</li>
+        </ul>
+
+        <h3>4. Ecosystem Alignment</h3>
+        <ul>
+            <li>Standards bodies need practitioner input. Practitioners need legitimacy. Insurers need evidence. Regulators need feasibility.</li>
+            <li>We translate NIST AI RMF, ISO 42001, and RAI Top-20 Controls into operational patterns—because we built from the same reality they're trying to codify.</li>
+            <li>We bridge ecosystems: DevSecOps, MLOps, GRC, cloud platforms, and policy—turning frameworks into practice.</li>
+        </ul>
+
+        <h2>💡 Our Values</h2>
+        <div class="values-list">
+            <p>We have come to value:</p>
+            <ul>
+                <li><strong>Governance as versioned, testable, reviewable code</strong> over governance as paperwork</li>
+                <li><strong>Minimum viable governance</strong> over exhaustive frameworks that never ship</li>
+                <li><strong>Observability and feedback at model, data, and deployment layers</strong> over static quarterly audits</li>
+                <li><strong>Ethical alignment in architecture</strong> over bolted-on fairness reviews</li>
+                <li><strong>Implementation over idealism, patterns over policy, community over compliance theater</strong></li>
+            </ul>
+            <p><em>We favor what enables velocity and trust over what creates friction and theater.</em></p>
+        </div>
+
+        <h2>📐 The 11 Principles</h2>
+
+        <div class="principle-card">
+            <h3>1. Governance belongs in the pipeline. Not in a PDF.</h3>
+            <p>If it can't run in CI/CD, it won't run at scale. Policy-as-code. Testing-as-governance. Version control for ethical decisions.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>2. Every system creates governance debt.</h3>
+            <p>The longer we ignore it, the greater the cost—in trust, safety, velocity, and liability. We measure it. We track it. We pay it down.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>3. Minimum viable governance gets us moving.</h3>
+            <p>Start small. Measure. Improve. Iterate. Build trust like we build features. Perfection is the enemy of shipping responsible AI.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>4. Policies must translate to executable code.</h3>
+            <p>YAML over yet another slide deck. Guardrails must be runnable, testable, and automatable. If your governance framework can't be coded, it won't be followed.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>5. Observability is non-negotiable.</h3>
+            <p>What we can't trace, we can't trust. Governance is measurable. Metrics matter: bias drift, data lineage, model behavior, downstream impact.</p>
+        </div>
+
+        <div class="principle-card" id="engineers">
+            <h3>6. Governance is everyone's job.</h3>
+            <p>Engineers deploy the guardrails. PMs prioritize the trade-offs. Legal defines the boundaries. Security tests the defenses. Ethicists challenge the assumptions. Responsibility doesn't dilute across roles—it multiplies.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>7. Feedback creates safety.</h3>
+            <p>From model users, downstream teams, auditors, and yes—even regulators. Fast feedback loops catch harm before it scales.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>8. Real-time beats retroactive.</h3>
+            <p>Governance lag kills safety. We embed checks at the speed of deployment. Pre-deployment validation > post-incident apologies.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>9. We design for harm reduction, not just risk mitigation.</h3>
+            <p>Algorithmic harm is measurable. We trace it. We test for it. We fix it—before deployment, not after the incident report. Bias, fairness, privacy, and safety are engineering problems with engineering solutions.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>10. Community is the compliance layer.</h3>
+            <p>Open patterns, public learning, mutual accountability—not secret committees or vendor lock-in. Standards emerge from shared practice, not top-down mandates.</p>
+        </div>
+
+        <div class="principle-card">
+            <h3>11. We map to standards, not the other way around.</h3>
+            <p>AIGovOps patterns translate naturally to NIST AI RMF (Govern-Map-Measure-Manage), ISO 42001, and RAI Top-20 Controls—because we built from the same operational reality they're trying to codify.</p>
+        </div>
+
+        <h2>🧠 Why This Manifesto Now?</h2>
+        
+        <h3>The Problem:</h3>
+        <ul>
+            <li>AI is scaling faster than governance frameworks can adapt</li>
+            <li>Enterprises are shipping models faster than they can audit them</li>
+            <li>Regulators are tightening expectations, but lack practitioner input</li>
+            <li>Governance debt is compounding across data, models, and operations</li>
+            <li>The market is flooded with point tools and slideware, but thin on operational patterns backed by real practitioners</li>
+        </ul>
+
+        <h3>The Opportunity:</h3>
+        <ul>
+            <li>DevSecOps proved that security and velocity aren't trade-offs—they're complementary</li>
+            <li>MLOps showed that operationalizing ML is an engineering discipline, not magic</li>
+            <li>The same playbook applies to governance: make it observable, automated, and embedded</li>
+        </ul>
+
+        <h3>Our Mission:</h3>
+        <p class="lead">We ship trust. Because code alone isn't neutral. And unchecked AI can harm people, not just performance metrics.</p>
+
+        <h2>🚀 How to Use This Manifesto</h2>
+
+        <h3 id="engineers">For Engineers & MLOps Teams</h3>
+        <p>Start with Principles <strong>1, 4, 5, 8</strong></p>
+        <ul>
+            <li>Implement governance-as-code in your next sprint</li>
+            <li>Add bias testing to your CI/CD pipeline</li>
+            <li>Instrument your models for observability</li>
+        </ul>
+
+        <h3 id="leadership">For CAIOs & AI Leadership</h3>
+        <p>Share Principles <strong>2, 3, 6, 11</strong> with your board</p>
+        <ul>
+            <li>Quantify your governance debt</li>
+            <li>Align your AI strategy with NIST AI RMF</li>
+            <li>Build cross-functional ownership models</li>
+        </ul>
+
+        <h3 id="grc">For Governance, Risk & Compliance (GRC) Teams</h3>
+        <p>Map Principles <strong>4, 7, 9, 11</strong> to your existing frameworks</p>
+        <ul>
+            <li>Translate policies into executable code</li>
+            <li>Establish feedback loops from stakeholders</li>
+            <li>Integrate AIGovOps controls with ISO 42001 or RAI Top-20</li>
+        </ul>
+
+        <h3 id="regulators">For Regulators & Standards Bodies</h3>
+        <p>Use Principles <strong>6, 10, 11</strong> to inform feasible policy</p>
+        <ul>
+            <li>Convene practitioners to test regulatory assumptions</li>
+            <li>Build standards on operational patterns, not ideals</li>
+            <li>Leverage community case studies as evidence</li>
+        </ul>
+
+        <h2>📄 License & Governance</h2>
+        <p>This manifesto is licensed under <strong>Creative Commons BY-SA 4.0</strong>.<br>
+        You are free to share, adapt, and build upon it—as long as you attribute AIGovOps and share your adaptations under the same license.</p>
+
+        <p><strong>Community Governance:</strong><br>
+        Major updates are proposed via GitHub and approved by the AIGovOps Council—a body of CAIOs, engineers, ethicists, and standards representatives.</p>
+
+        <h3>Version History:</h3>
+        <ul>
+            <li>v1.0 (Q4 2024): Initial release</li>
+            <li>v2.0 (Q4 2024): Added Ecosystem Alignment, strengthened principles, integrated NIST/ISO mapping</li>
+            <li>v2.1 (Current): Refined values, clarified positioning, updated community calls-to-action</li>
+        </ul>
+
+    </div>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Ship Trust at the Speed of Deployment?</h2>
+            <p>Join practitioners from leading organizations who are building governance into their AI systems—not around them.</p>
+            <div class="cta-buttons">
+                <a href="https://aigovopsfoundation.org" class="btn-primary btn-large">Join the Community</a>
+                <a href="/" class="btn-secondary btn-large">← Back to Home</a>
+                <a href="https://aigovops.substack.com" class="btn-tertiary btn-large">Subscribe to Updates</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>AIGovOps</h4>
+                    <p class="footer-tagline">Governance at the speed of deployment</p>
+                    <div class="social-links">
+                        <a href="https://twitter.com/aigovops" aria-label="Twitter">𝕏</a>
+                        <a href="https://linkedin.com/company/aigovops" aria-label="LinkedIn">in</a>
+                        <a href="https://github.com/aigovops" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Foundation</h4>
+                    <ul>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/contact.html">Contact Us</a></li>
+                        <li><a href="/about.html#team">Team</a></li>
+                        <li><a href="/about.html#governance">Governance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="https://aigovopsfoundation.org">Join Community</a></li>
+                        <li><a href="/manifesto.html">Manifesto</a></li>
+                        <li><a href="/resources.html">Resources</a></li>
+                        <li><a href="https://aigovops.io">GitHub</a></li>
+                        <li><a href="https://aigovops.substack.com">Substack</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/resources.html#playbooks">Playbooks</a></li>
+                        <li><a href="/resources.html#cases">Case Studies</a></li>
+                        <li><a href="/resources.html#templates">Templates</a></li>
+                        <li><a href="/resources.html#events">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 AIGovOps Foundation | 501(c)(3) Nonprofit</p>
+                <div class="footer-links">
+                    <a href="/privacy.html">Privacy Policy</a>
+                    <a href="/terms.html">Terms of Use</a>
+                    <a href="/code-of-conduct.html">Code of Conduct</a>
+                </div>
+                <p class="license">Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons BY-SA 4.0</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
